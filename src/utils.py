@@ -1,8 +1,17 @@
 def add(a, b):
-    return a + b
+    try:
+        return a + b
+    except TypeError:
+        return "Invalid input"
 
 def subtract(a, b):
-    return a - b
+    try:
+        return a - b
+    except TypeError:
+        return "Invalid input"
 
 def multiply(a, b):
-    return a * b
+    try:
+        return a * b
+    except TypeError:
+        return "Invalid input"
