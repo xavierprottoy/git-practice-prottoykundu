@@ -3,12 +3,12 @@
 ## Name
 Xavier Prottoy
 
-## Description
-This project demonstrates Git and GitHub workflows including:
-- commits
+## Final Status
+This project is completed as part of Git & GitHub assignment with:
 - branching
 - merging
-- push/pull operations
+- calculator functions
+- error handling
 ## Features
 - Calculator with add, subtract, multiply
 - Error handling implemented
