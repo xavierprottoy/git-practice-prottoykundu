@@ -4,4 +4,8 @@
 Xavier Prottoy
 
 ## Description
-This project is created to practice Git and GitHub including commits, branching, and merging.
+This project demonstrates Git and GitHub workflows including:
+- commits
+- branching
+- merging
+- push/pull operations
